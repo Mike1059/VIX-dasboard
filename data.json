@@ -1,122 +1,117 @@
 {
-  "updated_utc": "2026-12-15T06:08:09Z",
+  "updated_utc": "2026-12-17T06:23:15Z",
   "latest": {
-    "date": "2026-12-14",
-    "vix": 24.61,
-    "entropy": 91.8,
+    "date": "2026-12-16",
+    "vix": 23.77,
+    "entropy": 88.2,
     "regime": "high",
     "active_bins": 6
   },
   "history": [
     {
-      "date": "2025-12-15",
-      "vix": 16.5,
-      "entropy": 0.0
-    },
-    {
       "date": "2025-12-16",
       "vix": 16.48,
-      "entropy": -0.0
+      "entropy": 0.0
     },
     {
       "date": "2025-12-17",
       "vix": 17.62,
-      "entropy": 38.7
+      "entropy": -0.0
     },
     {
       "date": "2025-12-18",
       "vix": 16.87,
-      "entropy": 35.5
+      "entropy": 38.7
     },
     {
       "date": "2025-12-19",
       "vix": 14.91,
-      "entropy": 31.4
+      "entropy": 35.5
     },
     {
       "date": "2025-12-22",
       "vix": 14.08,
-      "entropy": 27.9
+      "entropy": 31.4
     },
     {
       "date": "2025-12-23",
       "vix": 14.0,
-      "entropy": 25.1
+      "entropy": 27.9
     },
     {
       "date": "2025-12-24",
       "vix": 13.47,
-      "entropy": 22.9
+      "entropy": 25.1
     },
     {
       "date": "2025-12-26",
       "vix": 13.6,
-      "entropy": 31.4
+      "entropy": 33.4
     },
     {
       "date": "2025-12-29",
       "vix": 14.2,
-      "entropy": 35.5
+      "entropy": 36.9
     },
     {
       "date": "2025-12-30",
       "vix": 14.33,
-      "entropy": 37.6
+      "entropy": 38.3
     },
     {
       "date": "2025-12-31",
       "vix": 14.95,
-      "entropy": 38.5
+      "entropy": 38.7
     },
     {
       "date": "2026-01-02",
       "vix": 14.51,
-      "entropy": 37.9
+      "entropy": 38.5
     },
     {
       "date": "2026-01-05",
       "vix": 14.9,
-      "entropy": 38.5
+      "entropy": 38.7
     },
     {
       "date": "2026-01-06",
       "vix": 14.75,
-      "entropy": 38.1
+      "entropy": 38.5
     },
     {
       "date": "2026-01-07",
       "vix": 15.38,
-      "entropy": 38.6
+      "entropy": 38.7
     },
     {
       "date": "2026-01-08",
       "vix": 15.45,
-      "entropy": 38.7
+      "entropy": 38.6
     },
     {
       "date": "2026-01-09",
       "vix": 14.49,
-      "entropy": 38.6
+      "entropy": 38.7
     },
     {
       "date": "2026-01-12",
       "vix": 15.12,
-      "entropy": 38.7
+      "entropy": 38.6
     },
     {
       "date": "2026-01-13",
       "vix": 15.98,
-      "entropy": 38.6
+      "entropy": 38.3
     },
     {
       "date": "2026-01-14",
       "vix": 16.75,
-      "entropy": 38.4
+      "entropy": 38.0
     },
     {
       "date": "2026-01-15",
       "vix": 15.84,
-      "entropy": 38.6
+      "entropy": 38.4
     },
     {
       "date": "2026-01-16",
@@ -1277,14 +1272,24 @@
       "date": "2026-12-14",
       "vix": 24.61,
       "entropy": 91.8
+    },
+    {
+      "date": "2026-12-15",
+      "vix": 25.4,
+      "entropy": 91.1
+    },
+    {
+      "date": "2026-12-16",
+      "vix": 23.77,
+      "entropy": 88.2
     }
   ],
   "current_bin_distribution": {
     "<-4": 1,
     "-4..-2": 3,
-    "-2..0": 7,
-    "0..+2": 4,
-    "+2..+4": 4,
+    "-2..0": 8,
+    "0..+2": 5,
+    "+2..+4": 2,
     ">+4": 2
   }
 }
